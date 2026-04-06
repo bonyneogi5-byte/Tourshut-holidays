@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #1a6b4a;
+  --secondary: #f4a335;
+  --dark: #0d1b2a;
+  --light: #f8f5f0;
+  --tour-text: #2c3e50;
+  --background: var(--light);
+  --foreground: var(--tour-text);
+}
+
+@layer base {
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display font-bold text-dark;
+  }
+}
+
+@layer components {
+  .section-padding {
+    @apply py-12 md:py-20 px-4 md:px-8 max-w-7xl mx-auto;
+  }
+  
+  .btn-primary {
+    @apply bg-primary text-white px-6 py-3 rounded-md font-medium hover:bg-opacity-90 transition-all duration-300;
+  }
+  
+  .btn-secondary {
+    @apply bg-secondary text-white px-6 py-3 rounded-md font-medium hover:bg-opacity-90 transition-all duration-300;
+  }
+}
